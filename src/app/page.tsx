@@ -153,7 +153,7 @@ export default function Home() {
               </div>
                         </div>
             <h3 className="text-2xl underline">Embedded & Hardware</h3>
-            <div className="grid grid-cols-3 text-accent gap-4 text-[14px] sm:text-lg">
+            <div className="grid grid-cols-2 text-accent gap-4 text-[14px] sm:text-lg">
 
               <div className="flex flex-col items-center gap-4 font-sans">
                 <SiEspressif size={40}/>
